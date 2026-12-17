@@ -1,4 +1,4 @@
-// Edite apenas os valores. Preços em centavos: 3499 = R$ 34,99.
+// Edite apenas os valores. Preços em centavos: 500 = R$ 5,00.
 window.SG_CONFIG = {
   "empresa": "Sanduíche do Guilherme",
   "whatsapp": "5531987565556",
@@ -7,13 +7,12 @@ window.SG_CONFIG = {
   "permitir_entrega": true,
   "permitir_retirada": true,
   "formas_pagamento": [
-    "Pix",
-    "Cartão",
-    "Dinheiro"
+    "Cartão (débito/crédito)",
+    "Pix pela maquininha",
+    "Dinheiro físico"
   ],
-  "taxa_entrega_centavos": null,
   "horario": "",
-  "endereco_retirada": "",
+  "endereco_retirada": "Rua Porto Seguro, 934 — Bairro Nova Vista",
   "mostrar_cervejas": true
 };
 
