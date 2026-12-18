@@ -6,6 +6,8 @@ window.SG_CONFIG = {
   "aceitar_pedidos": true,
   "permitir_entrega": true,
   "permitir_retirada": true,
+  "permitir_mesa": true,
+  "mesas": [1, 2, 3, 4, 5],
   "formas_pagamento": [
     "Cartão (débito/crédito)",
     "Pix pela maquininha",
@@ -252,6 +254,16 @@ window.SG_CATALOGO = [
     "categoria": "Adicionais",
     "nome": "Hambúrguer de frango",
     "centavos": 500,
+    "descricao": "",
+    "personalizavel": false,
+    "disponivel": true,
+    "somenteConsulta": false
+  },
+  {
+    "id": "a11",
+    "categoria": "Adicionais",
+    "nome": "Cebola",
+    "centavos": 300,
     "descricao": "",
     "personalizavel": false,
     "disponivel": true,
