@@ -160,6 +160,16 @@ window.SG_CATALOGO = [
     "somenteConsulta": false
   },
   {
+    "id": "o1",
+    "categoria": "Pratos",
+    "nome": "Omelete",
+    "centavos": 3000,
+    "descricao": "Bacon, frango, catupiry, cheddar, presunto, queijo e milho.",
+    "personalizavel": false,
+    "disponivel": true,
+    "somenteConsulta": false
+  },
+  {
     "id": "a1",
     "categoria": "Adicionais",
     "nome": "Molho verde",
@@ -180,9 +190,39 @@ window.SG_CATALOGO = [
     "somenteConsulta": false
   },
   {
+    "id": "a7",
+    "categoria": "Adicionais",
+    "nome": "Abacaxi",
+    "centavos": 300,
+    "descricao": "",
+    "personalizavel": false,
+    "disponivel": true,
+    "somenteConsulta": false
+  },
+  {
+    "id": "a11",
+    "categoria": "Adicionais",
+    "nome": "Cebola",
+    "centavos": 300,
+    "descricao": "",
+    "personalizavel": false,
+    "disponivel": true,
+    "somenteConsulta": false
+  },
+  {
     "id": "a3",
     "categoria": "Adicionais",
     "nome": "Bacon",
+    "centavos": 500,
+    "descricao": "",
+    "personalizavel": false,
+    "disponivel": true,
+    "somenteConsulta": false
+  },
+  {
+    "id": "a10",
+    "categoria": "Adicionais",
+    "nome": "Hambúrguer de frango",
     "centavos": 500,
     "descricao": "",
     "personalizavel": false,
@@ -220,16 +260,6 @@ window.SG_CATALOGO = [
     "somenteConsulta": false
   },
   {
-    "id": "a7",
-    "categoria": "Adicionais",
-    "nome": "Abacaxi",
-    "centavos": 300,
-    "descricao": "",
-    "personalizavel": false,
-    "disponivel": true,
-    "somenteConsulta": false
-  },
-  {
     "id": "a8",
     "categoria": "Adicionais",
     "nome": "Hambúrguer bovino 90 g",
@@ -244,26 +274,6 @@ window.SG_CATALOGO = [
     "categoria": "Adicionais",
     "nome": "Hambúrguer de picanha 120 g",
     "centavos": 800,
-    "descricao": "",
-    "personalizavel": false,
-    "disponivel": true,
-    "somenteConsulta": false
-  },
-  {
-    "id": "a10",
-    "categoria": "Adicionais",
-    "nome": "Hambúrguer de frango",
-    "centavos": 500,
-    "descricao": "",
-    "personalizavel": false,
-    "disponivel": true,
-    "somenteConsulta": false
-  },
-  {
-    "id": "a11",
-    "categoria": "Adicionais",
-    "nome": "Cebola",
-    "centavos": 300,
     "descricao": "",
     "personalizavel": false,
     "disponivel": true,
